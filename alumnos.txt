@@ -1,0 +1,8 @@
+Nombre: JUAN
+Edad: 20
+Direccion: San Carlos 123 Huachi
+-------------------------
+Nombre: Maria
+Edad: 26
+Direccion: Av Galo Plaza 563 Naciones Unidas
+-------------------------
